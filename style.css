@@ -806,6 +806,8 @@ strong { font-weight: 600; }
 
 /* ----- Button ----- */
 .offer-card__btn {
+  white-space: normal;
+  text-wrap: balance;
   width: 100%;
   margin-top: auto;
   text-align: center;
@@ -1150,8 +1152,11 @@ strong { font-weight: 600; }
     gap: 60px;
   }
   .offer-card {
+    min-width: 0;
+    overflow-wrap: anywhere;
     padding: 54px 24px 34px;
   }
+  .offer-card__leaf { flex-shrink: 1; min-width: 0; }
   .offer-card__script {
     font-size: 2rem;
   }
@@ -1181,6 +1186,7 @@ strong { font-weight: 600; }
 
 @media (max-width: 860px) {
   .header__brand { font-size: 1.4rem; }
+  .header__inner { gap: .5rem; }
 
   .hero__inner {
     grid-template-columns: 1fr;
@@ -1403,3 +1409,9 @@ strong { font-weight: 600; }
   }
 }
 
+@media (max-width: 365px) {
+  .header__logo-icon { width: 58px; height: 58px; }
+  .offer-card { padding-inline: 16px; }
+  .offer-card__btn { padding-inline: 12px; }
+  .offer-card__script-row { gap: 6px; }
+}
