@@ -1,0 +1,15 @@
+{
+  "title": "DARMbalance – Online-Coaching für Darmgesundheit",
+  "description": "Christine Lohmüller begleitet dich bei Fragen zu Ernährung und Darmgesundheit. Vergleiche die beiden Angebote und vereinbare ein kostenloses Kennenlerngespräch.",
+  "website": {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "DARMbalance",
+    "url": "https://my-darmbalance.de/",
+    "inLanguage": "de",
+    "publisher": {
+      "@type": "Person",
+      "name": "Christine Lohmüller"
+    }
+  }
+}
